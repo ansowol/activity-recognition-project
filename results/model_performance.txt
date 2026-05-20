@@ -1,0 +1,18 @@
+Accuracy: 0.9678329571106095
+
+Confusion Matrix:
+[[467  33   0]
+ [  0 715   7]
+ [  0  17 533]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Standing       1.00      0.93      0.97       500
+     Walking       0.93      0.99      0.96       722
+     Running       0.99      0.97      0.98       550
+
+    accuracy                           0.97      1772
+   macro avg       0.97      0.96      0.97      1772
+weighted avg       0.97      0.97      0.97      1772
+
